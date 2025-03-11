@@ -14,6 +14,7 @@
 * [ERD 명세서](https://teamsparta.notion.site/ERD-1b12dc3ef5148146b9bed3b00a183fdf)
 * [API명세서](https://teamsparta.notion.site/API-1b32dc3ef5148028916dca66201f9d35) 
 * [인프라 설계서](https://teamsparta.notion.site/1b32dc3ef5148093946cc6c80de28ff3)
+* [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
 
 ### 코드 컨벤션 
 
