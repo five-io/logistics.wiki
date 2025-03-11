@@ -15,4 +15,12 @@
 * [API명세서](https://teamsparta.notion.site/API-1b32dc3ef5148028916dca66201f9d35) 
 * [인프라 설계서](https://teamsparta.notion.site/1b32dc3ef5148093946cc6c80de28ff3)
 
+### 코드 컨벤션 
+
+
+### 브랜치 전략
+
+
+### issue/Pull Request 작성 가이드
+
 
