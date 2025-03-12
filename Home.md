@@ -32,13 +32,11 @@
 ## GIT 컨벤션 
 
 
-### 브랜치 전략
-- **Branch**
+### branch 전략
     1. release : 배포용 (main)
     2. develop: develop 브랜치 (개발)
     3. feature: 기능 개발 브랜치 (feat/도메인명-기능) 
 
-- 이슈
 ### issue/Pull Request 작성 가이드
 
 ![image (1)](https://github.com/user-attachments/assets/fd8a0d72-c7bd-4821-abea-0eb324adb7c5)
@@ -46,15 +44,15 @@
 ![image (2)](https://github.com/user-attachments/assets/b9819399-1852-49e5-acfe-b2c59a946bf5)
 
 
-Feature
+### Feature
 
 ![image (3)](https://github.com/user-attachments/assets/65e1d623-35a6-4ba5-82e5-7233bbc9f30f)
 
-Bug
+### Bug
 
 ![image (4)](https://github.com/user-attachments/assets/e07648ea-1aa3-4809-ad91-10f761fbf4ca)
 
-- PR
+### PR
 
 ![image (5)](https://github.com/user-attachments/assets/8766fa69-f8d6-49c5-8982-6feee6793dd1)
 
@@ -71,8 +69,6 @@ IntelliJ 일괄 적용 ( https://anywaydevlog.tistory.com/110)
 | PascalCase | 클래스,Exception |
 | camelCase | 변수,함수,메소드 |
 | UPPER_CASE | 상수변수 |
-
----
 
 ---
 
