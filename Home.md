@@ -28,9 +28,7 @@
 
 ## 역할 분담
 
-# 역할 분담
-
-![image.png](attachment:c62472bb-6533-4403-b5c5-f48c5b327c77:image.png)
+![image (1)](https://github.com/user-attachments/assets/93009060-1634-43ec-9857-a08bab984121)
 
 업체 및 상품: 신예나
 
