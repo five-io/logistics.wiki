@@ -13,6 +13,8 @@
 * [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
 * [역할분담](https://www.notion.so/teamsparta/1b32dc3ef5148001bc69ee4124f548cd)
 
+---
+
 ## 역할 분담
 
 ![image (1)](https://github.com/user-attachments/assets/93009060-1634-43ec-9857-a08bab984121)
@@ -27,7 +29,7 @@
 
 슬랙, AI: 양수영
 
-
+---
 
 ## GIT 컨벤션 
 
