@@ -23,37 +23,36 @@
 
 ## 배송담당자
 ![2](https://github.com/user-attachments/assets/11d8b385-26b8-44b2-aab8-19018539d4db)
-
-## 슬랙메시지
 ![3](https://github.com/user-attachments/assets/2d31941f-0131-4a6d-8f63-064d0d32e005)
 
-## AI 연동
+## 슬랙메시지
 ![4](https://github.com/user-attachments/assets/d240cefc-4025-4907-a8e1-33f4d677cbc0)
 
-## 업체
+## AI 연동
 ![5](https://github.com/user-attachments/assets/de18f1f0-9fc0-43b8-aa57-cd39611ddd70)
 
-## 상품
+## 업체
 ![6](https://github.com/user-attachments/assets/7f7a56c4-78a6-46db-8418-eb48aa17faef)
 
-## 재고
+## 상품
 ![7](https://github.com/user-attachments/assets/f00dc1b8-78d4-4bf8-b6bb-d1e85ef53d2b)
 
-## 허브
+## 재고
 ![8](https://github.com/user-attachments/assets/826daaa9-3661-4dcf-91a1-dc86e48a4198)
 
-## 이동정보
+## 허브
 ![9](https://github.com/user-attachments/assets/37cd8890-3366-4f29-9b2a-84f1f353aa56)
 
-## 주문
+## 이동정보
 ![10](https://github.com/user-attachments/assets/93d41fa7-1365-4097-bfc4-d5d205621e63)
 
-## 배송
+## 주문
 ![11](https://github.com/user-attachments/assets/f72225df-dba0-49a2-a5b4-36749237b4fd)
 
-## 배송경로
+## 배송
 ![12](https://github.com/user-attachments/assets/bdf182f4-d8ff-419e-a8a4-14346299936d)
 
+## 배송경로
 ![13](https://github.com/user-attachments/assets/f790e060-b075-42a9-bca2-cb4572406279)
 
 ---
