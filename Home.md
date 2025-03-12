@@ -15,11 +15,6 @@
 
 
 
-## 인프라 설계서
-
-![인프라설계서](https://github.com/user-attachments/assets/cf7bb583-013b-4da1-81a3-3f989fb2ea6f)
-
----
 
 ## 역할 분담
 
