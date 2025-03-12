@@ -5,13 +5,13 @@
 
 ### 링크
 * [노션링크](https://teamsparta.notion.site/5-I-O-1b12dc3ef51480f392b7c224196b5cae) 
-* [테이블명세서](https://teamsparta.notion.site/1b32dc3ef5148072bf4aeefb2f4e2ef0)
-* [ERD 명세서](https://teamsparta.notion.site/ERD-1b12dc3ef5148146b9bed3b00a183fdf)
-* [domain 다이어그램](https://www.notion.so/teamsparta/1b32dc3ef51480de83efdaad2e78596f)
-* [API명세서](https://teamsparta.notion.site/API-1b32dc3ef5148028916dca66201f9d35) 
-* [인프라 설계서](https://teamsparta.notion.site/1b32dc3ef5148093946cc6c80de28ff3)
-* [역할분담](https://www.notion.so/teamsparta/1b32dc3ef5148001bc69ee4124f548cd)
-* [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
+* [테이블명세서](https://github.com/five-io/logistics/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C)
+* [ERD 명세서](https://github.com/five-io/logistics/wiki/ERD-%EB%AA%85%EC%84%B8%EC%84%9C)
+* [domain 다이어그램](https://github.com/five-io/logistics/wiki/domain-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+* [API명세서](https://github.com/five-io/logistics/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C) 
+* [인프라 설계서](https://github.com/five-io/logistics/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EC%84%9C)
+* [역할분담](https://github.com/five-io/logistics/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
+* [컨벤션](https://github.com/five-io/logistics/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 
 ---
