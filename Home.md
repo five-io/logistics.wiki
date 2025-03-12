@@ -14,19 +14,6 @@
 * [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
 
 
----
-
-## ERD 명세서
-
-
-
----
-
-## domain 다이어그램
-
-![image (6)](https://github.com/user-attachments/assets/2b4fdf55-9e9d-47b1-b451-aa34385cd57f)
-
----
 
 ## 인프라 설계서
 
