@@ -1,8 +1,3 @@
----
-
-## API 명세서
-
-
 ![1](https://github.com/user-attachments/assets/84ba7a94-902d-46bb-92a4-8c083a5e2eef)
 
 ![2](https://github.com/user-attachments/assets/b7c19f80-3bcf-45be-9744-00e15871e3e5)
