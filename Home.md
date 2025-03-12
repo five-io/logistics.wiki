@@ -20,8 +20,8 @@
 
 ## 사용자
 
-[[제목 없음](https://www.notion.so/1b32dc3ef5148021843cd336629272db?pvs=21)](https://www.notion.so/1b32dc3ef5148021843cd336629272db?pvs=21)
-
+https://www.notion.so/teamsparta/1b32dc3ef5148021843cd336629272db?v=1b32dc3ef51481f5bef5000cd710a24d&pvs=4
+[사용자](https://www.notion.so/teamsparta/1b32dc3ef5148021843cd336629272db?v=1b32dc3ef51481f5bef5000cd710a24d&pvs=4)
 ## 배송담당자
 
 ## 슬랙메시지
