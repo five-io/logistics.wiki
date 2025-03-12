@@ -18,7 +18,7 @@
 
 ## ERD 명세서
 
-![image (7)](https://github.com/user-attachments/assets/08f31970-e4e3-4481-a252-0fc76d818fe6)
+
 
 ---
 
