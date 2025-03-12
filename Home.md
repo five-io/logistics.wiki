@@ -14,22 +14,6 @@
 * [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
 
 
-
-
-## 역할 분담
-
-![image (1)](https://github.com/user-attachments/assets/93009060-1634-43ec-9857-a08bab984121)
-
-업체 및 상품: 신예나
-
-배송관리: 문고은
-
-허브, 주문: 김민경 
-
-사용자 및 담당자 관리: 이태훈
-
-슬랙, AI: 양수영
-
 ---
 
 ## GIT 컨벤션 
