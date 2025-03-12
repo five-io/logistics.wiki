@@ -50,7 +50,7 @@
 ![11](https://github.com/user-attachments/assets/f72225df-dba0-49a2-a5b4-36749237b4fd)
 
 ## 배송
-![12](https://github.com/user-attachments/assets/bdf182f4-d8ff-419e-a8a4-14346299936d)
+![12](https://github.com/user-attachments/assets/5e091dc1-ed14-428f-9765-e2fc1ffcc3cc)
 
 ## 배송경로
 ![13](https://github.com/user-attachments/assets/f790e060-b075-42a9-bca2-cb4572406279)
