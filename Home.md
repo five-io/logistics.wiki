@@ -16,6 +16,7 @@
 * [API명세서](https://teamsparta.notion.site/API-1b32dc3ef5148028916dca66201f9d35) 
 * [인프라 설계서](https://teamsparta.notion.site/1b32dc3ef5148093946cc6c80de28ff3)
 * [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
+[역할분담](https://www.notion.so/teamsparta/1b32dc3ef5148001bc69ee4124f548cd)
 
 ### 코드 컨벤션 
 
