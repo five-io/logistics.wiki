@@ -22,7 +22,7 @@
 ![1](https://github.com/user-attachments/assets/f1465af8-5c15-40d9-9c0f-476a51e480d0)
 
 ## 배송담당자
-![2](https://github.com/user-attachments/assets/11d8b385-26b8-44b2-aab8-19018539d4db)
+![2](https://github.com/user-attachments/assets/b7c19f80-3bcf-45be-9744-00e15871e3e5)
 ![3](https://github.com/user-attachments/assets/2d31941f-0131-4a6d-8f63-064d0d32e005)
 
 ## 슬랙메시지
