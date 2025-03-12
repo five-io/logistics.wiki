@@ -19,7 +19,7 @@
 ## API 명세서
 
 ## 사용자
-![1](https://github.com/user-attachments/assets/f1465af8-5c15-40d9-9c0f-476a51e480d0)
+![1](https://github.com/user-attachments/assets/84ba7a94-902d-46bb-92a4-8c083a5e2eef)
 
 ## 배송담당자
 ![2](https://github.com/user-attachments/assets/b7c19f80-3bcf-45be-9744-00e15871e3e5)
