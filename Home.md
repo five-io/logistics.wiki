@@ -29,7 +29,7 @@
 
 
 
-## 코드 컨벤션 
+## GIT 컨벤션 
 
 
 ### 브랜치 전략
@@ -41,21 +41,22 @@
 - 이슈
 ### issue/Pull Request 작성 가이드
 
-![image.png](attachment:e4e698bc-7c58-414e-88ec-9b8c871ec391:image.png)
+![image (1)](https://github.com/user-attachments/assets/fd8a0d72-c7bd-4821-abea-0eb324adb7c5)
 
-![image.png](attachment:32a94f7b-a79a-4419-885d-55912d57ac7d:image.png)
+![image (2)](https://github.com/user-attachments/assets/b9819399-1852-49e5-acfe-b2c59a946bf5)
+
 
 Feature
 
-![image.png](attachment:63e1c30c-300a-4815-adab-34a5bbd4aee3:image.png)
+![image (3)](https://github.com/user-attachments/assets/65e1d623-35a6-4ba5-82e5-7233bbc9f30f)
 
 Bug
 
-![image.png](attachment:f6ba1d1d-fcb5-4628-a04f-279c40d9adfe:image.png)
+![image (4)](https://github.com/user-attachments/assets/e07648ea-1aa3-4809-ad91-10f761fbf4ca)
 
 - PR
 
-![image.png](attachment:3289518e-262a-42dc-8b6b-f0cbfc4cb3f6:image.png)
+![image (5)](https://github.com/user-attachments/assets/8766fa69-f8d6-49c5-8982-6feee6793dd1)
 
 ---
 
@@ -158,8 +159,8 @@ IntelliJ 일괄 적용 ( https://anywaydevlog.tistory.com/110)
         
         그리고 JPA를 사용하는 구체적인 구현체(`JpaOrderRepository`)는 **Infrastructure 계층**으로 분리하여 관리하는 것이 올바른 설계 방식입니다.
         
-        ![계층간 요소에 대한 예시 이미지](attachment:9aa32133-d1ea-48af-9d9b-a292b3d7184b:제목_없는_다이어그램.drawio_(1).png)
-        
+![제목 없는 다이어그램 drawio (1)](https://github.com/user-attachments/assets/20ad526f-5615-4a6f-843a-9b1bb4522ebe)
+
         계층간 요소에 대한 예시 이미지
         
     - `UserService` 와 `UserClient` 의 차이는 무엇인가요 ?
