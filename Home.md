@@ -12,6 +12,38 @@
 * [인프라 설계서](https://teamsparta.notion.site/1b32dc3ef5148093946cc6c80de28ff3)
 * [역할분담](https://www.notion.so/teamsparta/1b32dc3ef5148001bc69ee4124f548cd)
 * [깃 컨벤션](https://www.notion.so/teamsparta/GIT-1b12dc3ef51481918953e64d003b0b2c)
+
+
+---
+
+## API 명세서
+
+## 사용자
+
+[[제목 없음](https://www.notion.so/1b32dc3ef5148021843cd336629272db?pvs=21)](https://www.notion.so/1b32dc3ef5148021843cd336629272db?pvs=21)
+
+## 배송담당자
+
+## 슬랙메시지
+
+## AI 연동
+
+## 업체
+
+## 상품
+
+## 재고
+
+## 허브
+
+## 이동정보
+
+## 주문
+
+## 배송
+
+## 배송경로
+
 ---
 
 ## ERD 명세서
@@ -23,12 +55,6 @@
 ## domain 다이어그램
 
 ![image (6)](https://github.com/user-attachments/assets/2b4fdf55-9e9d-47b1-b451-aa34385cd57f)
-
----
-
-## API 명세서
-
-
 
 ---
 
