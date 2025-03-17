@@ -8,6 +8,6 @@
             <li><a href="https://github.com/five-io/logistics/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C"> 🔎 API 명세서</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EC%84%9C"> 🗃️ 인프라 설계서</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98"> 🖊️ 컨벤션</a> </li>
-            <li><a href="https://github.com/five-io/logistics/wiki/Flow-Chart"> 🖊️ Flow Chart</a> </li>
+            <li><a href="https://github.com/five-io/logistics/wiki/Flow-Chart"> 🧷 Flow Chart</a> </li>
         </ul>
 <br/>
