@@ -12,8 +12,7 @@
 
 <details>
   <summary>에그리거트 구조도</summary>
-![에그리거트 구조도](https://github.com/user-attachments/assets/e99a3ad9-5472-4037-8534-c19ad5874530)
-
+![에그리거트 구조도](https://github.com/five-io/logistics/wiki/%EC%97%90%EA%B7%B8%EB%A6%AC%EA%B1%B0%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EB%8F%84)
 </details>
 
 <details>
