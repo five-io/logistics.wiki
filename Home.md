@@ -22,7 +22,7 @@
 사용자 및 담당자 관리: 이태훈
 
 슬랙, AI: 양수영
-\</details>
+</details>
 
 <details>
   <summary>ERD 명세서</summary>
