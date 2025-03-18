@@ -92,3 +92,21 @@
 | **업체 단건 조회** | GET    | `/api/companys/{companyId}`   | 마스터관리자, 허브관리자, 배송담당자 | ```json { "companyId": "업체id" } ``` | 업체(단건) 조회 |
 | **업체 수정** | PATCH  | `/api/companys/{companyId}`   | 마스터관리자, 허브관리자         | ```json { "companyId": "업체id" } ``` | 수정된 업체 내용 |
 | **업체 삭제** | DELETE | `/api/companys/{companyId}`   | 마스터관리자, 허브관리자         | ```json { "companyId": "업체id" } ``` | 삭제된 업체 번호 |
+
+# 상품 API
+| 기능         | Method | URL                                | 접근권한                                 | Request | Response |
+|------------|--------|-----------------------------------|-------------------------------------|----------|----------|
+| **상품등록** | POST   | `/api/products`                 | 마스터관리자, 허브관리자, 업체담당자     | ```json { "hub_id": "허브ID", "product_name": "상품명", "product_detail": "상품내용", "company_id": "업체ID" } ``` | 작성된 상품 번호 |
+| **상품 검색** | GET    | `/api/products/search`          | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | ```json { "query": "검색키워드", "page": "페이지번호", "size": "데이터수", "sortBy": "정렬기준", "isAsc": "정렬순서" } ``` | 상품검색 리스트 |
+| **상품 단건 조회** | GET    | `/api/products/{productId}`   | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | ```json { "productId": "상품ID" } ``` | 상품(단건) 조회 |
+| **상품 수정** | PATCH  | `/api/products/{productId}`   | 마스터관리자, 허브관리자, 업체담당자     | ```json { "productId": "상품ID" } ``` | 수정된 상품 내용 |
+| **상품 삭제** | DELETE | `/api/products/{productId}`   | 마스터관리자, 허브관리자              | ```json { "productId": "상품ID" } ``` | 삭제된 상품 번호 |
+
+# 재고 API
+| 기능         | Method | URL                        | 접근권한                            | Request | Response |
+|------------|--------|---------------------------|--------------------------------|----------|----------|
+| **재고 등록** | POST   | `/api/stocks/create`      | 마스터관리자, 허브관리자, 업체담당자 | ```json { "product_id": 3, "quantity": 100 } ``` | 작성된 재고 내용 |
+| **재고 조회** | GET    | `/api/stocks/read/{id}`  | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 | ```json { "product_id": 3 } ``` | 재고 단 건 내용 |
+| **재고 수정** | PATCH  | `/api/stocks/update/{id}` | 마스터관리자, 허브관리자, 업체담당자 | ```json { "quantity": 50 } ``` | 수정된 재고 내용 |
+| **재고 삭제** | DELETE | `/api/stocks/remove/{id}` | 마스터관리자, 허브관리자 | 없음 | 삭제된 재고 번호 |
+| **재고 전체 조회** | GET    | `/api/stocks`         | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 | 없음 | 재고 전체 내용 |
