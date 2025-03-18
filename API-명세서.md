@@ -1,12 +1,12 @@
 # 사용자 API
 | 기능               | Method | URL                               | 접근권한                                              | Request | Response |
 |------------------|--------|-------------------------------------|-------------------------------------------------------|----------|----------|
-| **회원가입**      | POST   | `/api/users/signup`                            | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "role": "ROLE_CUSTOMER" } ``` | 없음 |
-| **회원정보 조회**  | GET    | `/api/users`                                  | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | `jwt` | ```json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "createdAt": "" } ``` |
-| **로그인**        | POST   | `/api/users/login`                            | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "password": "Test0311@" } ``` | `jwt` |
-| **로그아웃**      | POST   | `/api/users/logout`                           | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | "로그아웃 완료 내용" |
-| **회원정보 수정**  | PATCH  | `/api/users/update`                           | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "name": "tester", "slack_id": "" } ``` | "수정 완료 내용" |
-| **회원 탈퇴**     | PATCH  | `/api/users/resign`                           | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "slack_id": "" } ``` | "회원 탈퇴 내용" |
+| **회원가입**      | POST   | `/api/users/signup`| 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "role": "ROLE_CUSTOMER" } ``` | 없음 |
+| **회원정보 조회**  | GET    | `/api/users`| 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | `jwt` | ```json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "createdAt": "" } ``` |
+| **로그인**        | POST   | `/api/users/login` | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "password": "Test0311@" } ``` | `jwt` |
+| **로그아웃**      | POST   | `/api/users/logout` | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | "로그아웃 완료 내용" |
+| **회원정보 수정**  | PATCH  | `/api/users/update`| 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "name": "tester", "slack_id": "" } ``` | "수정 완료 내용" |
+| **회원 탈퇴**     | PATCH  | `/api/users/resign`| 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "slack_id": "" } ``` | "회원 탈퇴 내용" |
 | **회원정보 정렬 조회** | GET    | `/api/users?page=1&size=1&sortBy=createAt&isAsc=true` | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | 조회된 회원 정보 목록 |
 
 
@@ -72,11 +72,11 @@
 # 배송 경로 API
 | 기능         | Method | URL                                                                                             | 접근권한                                           | request                                                                                             | response             |
 |-------------|--------|-------------------------------------------------------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------|----------------------|
-| 배송 경로 조회  | GET    | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true                     | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 관련 경로 리스트 |
-| 배송 경로 상세  | GET    | /api/delivery-routes/{deliveryRouteId}                                                        | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 상세 내용   |
-| 배송 경로 생성  | POST   | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true                    | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“,”arrivalDate”:“2023-03-10”,“desc”:“설명“}`                               | 작성된 배송 경로 내용 |
-| 배송 경로 수정  | PATCH  | /api/delivery-routes/{deliveryRouteId}                                                        | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“}`                                                                        | 수정된 배송 경로 정보 |
-| 배송 경로 삭제  | DELETE | /api/delivery-routes/{deliveryRouteId}                                                        | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 삭제 결과   |
+| 배송 경로 조회  | GET    | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}` | 배송 경로 관련 경로 리스트 |
+| 배송 경로 상세  | GET    | /api/delivery-routes/{deliveryRouteId}| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 상세 내용   |
+| 배송 경로 생성  | POST   | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“,”arrivalDate”:“2023-03-10”,“desc”:“설명“}`| 작성된 배송 경로 내용 |
+| 배송 경로 수정  | PATCH  | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“}` | 수정된 배송 경로 정보 |
+| 배송 경로 삭제  | DELETE | /api/delivery-routes/{deliveryRouteId}| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 삭제 결과   |
 
 # AI 연동 API
 | 기능         | Method | URL                                      | 접근권한    | Request | Response |
