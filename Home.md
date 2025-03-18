@@ -13,7 +13,16 @@
 <details>
   <summary>도메인 다이어그램 & 역할분담</summary>
   <img src="https://private-user-images.githubusercontent.com/64643668/421720526-93009060-1634-43ec-9857-a08bab984121.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDIzMTUwNTIsIm5iZiI6MTc0MjMxNDc1MiwicGF0aCI6Ii82NDY0MzY2OC80MjE3MjA1MjYtOTMwMDkwNjAtMTYzNC00M2VjLTk4NTctYTA4YmFiOTg0MTIxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzE4VDE2MTkxMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWUxYzVkYzVlOWMzZWU5MDIyYzhhMTdiNmU2ZDFiOGYzYzU3NzE5ZjJhNTkxNWM0YTcxZTdjYzRiZmNmYmU3MDAmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.Ne5eQBFXgw3Rka3f-pyF7l3n5DXCZCYS7rynXvHYyv0" alt="도메인 다이어그램">
-</details>
+업체 및 상품: 신예나
+
+배송관리: 문고은
+
+허브, 주문: 김민경
+
+사용자 및 담당자 관리: 이태훈
+
+슬랙, AI: 양수영
+\</details>
 
 <details>
   <summary>ERD 명세서</summary>
