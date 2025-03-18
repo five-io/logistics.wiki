@@ -25,13 +25,13 @@
 | **업체배송시작** | POST   | `/api/deliverys/company/start`        | 업체관리자 | ```json { "deliveryStatus": "현재상태", "hub_id": "허브ID", "company_id": "업체ID", "delivery_manager": "배송담당자ID" } ``` | ```json { "deliveryStatus": "배송시작", "estimated_distance_km": "예상거리", "estimated_distance_min": "예상소요시간", "delivery_manager": "배송담당자ID", "product_name": "상품명" } ``` |
 | **업체배송완료** | PATCH  | `/api/deliverys/company/complete`     | 업체관리자 | ```json { "deliveryStatus": "배송완료", "hub_id": "허브ID", "company_id": "업체ID", "delivery_manager": "배송담당자ID" } ``` | ```json { "deliveryStatus": "배송완료", "actual_distance_km": "실제거리", "actual_distance_min": "실제소요시간", "delivery_manager": "배송담당자ID", "product_name": "상품명" } ``` |
 
-# 슬랙 메시지 API
+# 슬랙 API
 
 | 기능           | Method | URL                                                                           | 접근권한          | Request                                                                                          | Response               |
 |--------------|--------|----------------------------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------|------------------------|
 | 슬랙 등록      | POST   | /api/slacks                                                               | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | `{ "user-id": "1", "receive-id": "receive-id", "order-id": "order-id", "message": "test1", "delivery-time": "2025-06-03T01:06:44" }` | 작성된 슬랙메시지 번호 |
-| 슬랙 검색      | GET    | /api/slacks/search?query={query}&page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자      | `{ "query": "검색키워드", "page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" }` | 슬랙메시지 검색 리스트 |
-| 슬랙 조회      | GET    | /api/slacks/read/page={page}&size={size}&sort={sort}&orderby={orderby}    | 마스터관리자      | `{ "page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" }`                          | 슬랙 전체 조회        |
+| 슬랙 검색      | GET    | /api/slacks/search?query={query}&page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자      | `{ "query": "검색키워드", "page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" }` | 슬랙메시지 검색 목록 |
+| 슬랙 조회      | GET    | /api/slacks/read/page={page}&size={size}&sort={sort}&orderby={orderby}    | 마스터관리자      | `{ "page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" }`                          | 슬랙메시지 전체 목록 조회        |
 | 슬랙 삭제      | DELETE | /api/slacks/delete/{id}                                                   | 마스터관리자      | `{ "id": "slack-id" }`                                                                         | 삭제된 슬랙메시지 번호 |
 | 슬랙 상태 변경 | PUT    | /api/slacks/status                                                        | 마스터관리자      | `{ "send_status": "발송완료" }`                                                                | 수정된 슬랙메시지 정보 |
 
