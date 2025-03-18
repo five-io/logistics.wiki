@@ -12,7 +12,7 @@
 
 <details>
   <summary>에그리거트 구조도</summary>
- <img src="https://raw.githubusercontent.com/five-io/logistics/wiki/에그리거트-구조도.png" alt="에그리거트 구조도">
+ <img src="https://private-user-images.githubusercontent.com/…N0In0.chRIDHE4X0fLYOs9KEx9zk4IzjXi8GW4nixCZ4TNT8E" alt="에그리거트 구조도">
 </details>
 
 <details>
