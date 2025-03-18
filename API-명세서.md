@@ -26,13 +26,34 @@
 | **업체배송완료** | PATCH  | `/api/deliverys/company/complete`     | 업체관리자 | ```json { "deliveryStatus": "배송완료", "hub_id": "허브ID", "company_id": "업체ID", "delivery_manager": "배송담당자ID" } ``` | ```json { "deliveryStatus": "배송완료", "actual_distance_km": "실제거리", "actual_distance_min": "실제소요시간", "delivery_manager": "배송담당자ID", "product_name": "상품명" } ``` |
 
 # 슬랙 메시지 API
-| 기능               | Method | URL                                           | 접근권한                                   | Request | Response |
-|------------------|--------|----------------------------------------------|-----------------------------------------|----------|----------|
-| **슬랙메시지 등록** | POST   | `/api/slack-messages`                      | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | ```json { "slack_message_id": "슬랙 메시지 id" } ``` | 작성된 슬랙메시지 번호 |
-| **슬랙메시지 검색** | GET    | `/api/slack-messages/search`               | 마스터관리자 | ```json { "query": "검색키워드", "page": "페이지번호", "size": "데이터수", "sortBy": "정렬기준", "isAsc": "정렬순서" } ``` | 슬랙메시지 검색 리스트 |
-| **슬랙메시지 조회** | GET    | `/api/slack-messages/{slackMessageId}`     | 마스터관리자 | ```json { "slack_message_id": "슬랙 메시지 id" } ``` | 슬랙(단건) 조회 |
-| **슬랙메시지 수정** | PATCH  | `/api/slack-messages/{slackMessageId}`     | 마스터관리자 | ```json { "slack_message_id": "슬랙 메시지 id" } ``` | 수정된 슬랙메시지 내용 |
-| **슬랙메시지 삭제** | DELETE | `/api/slack-messages/{slackMessageId}`     | 마스터관리자 | ```json { "slack_message_id": "슬랙 메시지 id" } ``` | 삭제된 슬랙메시지 번호 |
+
+기능 | Method | URL | 접근권한 | Request | Response
+-- | -- | -- | -- | -- | --
+슬랙 등록 | POST | /api/slacks | 마스터관리자, |   |  
+허브관리자, |   |   |   |   |  
+배송담당자, |   |   |   |   |  
+업체담당자 | `{ |   |   |   |  
+"user-id": "1", |   |   |   |   |  
+"receive-id": "receive-id", |   |   |   |   |  
+"order-id": "order-id", |   |   |   |   |  
+"message": "test1", |   |   |   |   |  
+"delivery-time": "2025-06-03T01:06:44" |   |   |   |   |  
+}` | 작성된 슬랙메시지 번호 |   |   |   |  
+슬랙 검색 | GET | /api/slacks/search?query={query}&page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | `{ |  
+"query": "검색키워드", |   |   |   |   |  
+"page": "0", |   |   |   |   |  
+"size": "10", |   |   |   |   |  
+"sort": "CREATED", |   |   |   |   |  
+"orderby": "DESC" |   |   |   |   |  
+}` | 슬랙메시지 검색 리스트 |   |   |   |  
+슬랙 조회 | GET | /api/slacks/read/page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | `{ |  
+"page": "0", |   |   |   |   |  
+"size": "10", |   |   |   |   |  
+"sort": "CREATED", |   |   |   |   |  
+"orderby": "DESC" |   |   |   |   |  
+}` | 슬랙(단건) 조회 |   |   |   |  
+슬랙 삭제 | DELETE | /api/slacks/delete/{id} | 마스터관리자 | { "id": "slack-id" } | 삭제된 슬랙메시지 번호
+슬랙 상태 변경 | PUT | /api/slacks/status | 마스터관리자 | { "send_status": "발송완료" } | 수정된 슬랙메시지 정보
 
 # 허브 API
 | 기능         | Method | URL                       | 접근권한                               | request                                                                                                                      | response         |
@@ -78,11 +99,12 @@
 | 배송 경로 수정  | PATCH  | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“}` | 수정된 배송 경로 정보 |
 | 배송 경로 삭제  | DELETE | /api/delivery-routes/{deliveryRouteId}| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 삭제 결과   |
 
-# AI 연동 API
-| 기능         | Method | URL                                      | 접근권한    | Request | Response |
-|------------|--------|-----------------------------------------|-----------|----------|----------|
-| **AI 연동 등록** | POST   | `/api/ai-interlocks`                   | 배송담당자 | ```json { "ai_interlock_id": "ai 연동 id" } ``` | 작성된 ai 연동 번호 |
-| **AI 연동 수정** | PATCH  | `/api/ai-interlocks/{aiInterlockId}`  | 배송담당자 | ```json { "ai_interlock_id": "ai 연동 id" } ``` | 수정된 슬랙메시지 내용 |
+# AI API
+기능 | Method | URL | 접근권한 | Request | Response
+-- | -- | -- | -- | -- | --
+AI 등록 | POST | /api/ai | 배송담당자 | { "order-id": "ai-id","order-person": "주문자 이름","product-info": "소고기 3kg","requests": "긴급 주문일로부터 7일내로 배송 부탁드립니다.","delivery-area":"화성시 센터","arrived-area":"강릉 센터","delivery-person":"배송 담당자" } | 작성된 AI ID
+AI 삭제 | DELETE | /api/ai/delete/{id} | 배송담당자 | { "ai-id": "ai-id" } | 삭제된 AI ID
+
 
 # 업체 API
 | 기능         | Method | URL                                | 접근권한                          | Request | Response |
