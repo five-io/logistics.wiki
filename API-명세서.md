@@ -7,7 +7,7 @@
 | **로그아웃**      | POST   | `/api/users/logout` | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | "로그아웃 완료 내용" |
 | **회원정보 수정**  | PATCH  | `/api/users/update`| 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "username": "test0311", "name": "tester", "slack_id": "" } ``` | "수정 완료 내용" |
 | **회원 탈퇴**     | PATCH  | `/api/users/resign`| 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | ```json { "slack_id": "" } ``` | "회원 탈퇴 내용" |
-| **회원정보 정렬 조회** | GET    | `/api/users?page=1&size=1&&nbsp;&nbsp;sortBy=createAt&isAsc=true` | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | 조회된 회원 정보 목록 |
+| **회원정보 정렬 조회** | GET    | `/api/users?page=1&size=1&</br>sortBy=createAt&isAsc=true` | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | 조회된 회원 정보 목록 |
 
 
 # 배송담당자 API
