@@ -1,7 +1,4 @@
 # 사용자 API
-<html>
-<body>
-<!--StartFragment-->
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
 회원가입 | POST | /api/users/signup | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "role": "ROLE_CUSTOMER" } | 없음
@@ -12,9 +9,6 @@
 회원 탈퇴 | PATCH | /api/users/resign | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | json { "slack_id": "" } | "회원 탈퇴 내용"
 회원정보 정렬 조회 | GET | /api/users?page=1&size=1&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | 조회된 회원 정보 목록
 
-<!--EndFragment-->
-</body>
-</html>
 
 
 
