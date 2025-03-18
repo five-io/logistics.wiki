@@ -12,7 +12,8 @@
 
 <details>
   <summary>에그리거트 구조도</summary>
-![image (6)](https://github.com/user-attachments/assets/2b4fdf55-9e9d-47b1-b451-aa34385cd57f)
+![에그리거트 구조도](https://github.com/user-attachments/assets/e99a3ad9-5472-4037-8534-c19ad5874530)
+
 </details>
 
 <details>
