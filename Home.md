@@ -12,7 +12,7 @@
 
 <details>
   <summary>에그리거트 구조도</summary>
-  에그리거트(Aggregate) 구조도를 포함한 설명을 작성합니다.
+![image (6)](https://github.com/user-attachments/assets/2b4fdf55-9e9d-47b1-b451-aa34385cd57f)
 </details>
 
 <details>
