@@ -38,7 +38,7 @@
 
 <details>
   <summary>API 명세서</summary>
-  ### 사용자 API
+### 사용자 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
 회원가입 | POST | /api/users/signup | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 |{ "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "role": "ROLE_MASTER""hub_id":{id} } | 회원가입내역
