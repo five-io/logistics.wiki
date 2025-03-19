@@ -109,11 +109,12 @@ actual_distance_km | DOUBLE | 실제 거리
 actual_duration_min | LONG | 실제 소요시간
 delivery_status | ENUM | 현재 상태
 
-<h3>8. 이동정보관리 (p_locations)</h3>
+<h3>8. 이동정보관리 (p_hub_routes)</h3>
 
 필드 이름 | 데이터 타입 | 설명
 -- | -- | --
 loacation_id | UUID | 이동정보 ID
+sequence     | INTEGER | 시퀀스
 depart_id | UUID | 출발허브 ID
 arrive_id | UUID | 도착허브 ID
 taken_time | LONG | 소요시간
