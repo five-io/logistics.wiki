@@ -94,7 +94,20 @@
 # AI API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-AI 등록 | POST | /api/ai | 배송담당자 | { "order-id": "order-id","order-person": "주문자 이름","product-info": "소고기 3kg","requests": "긴급 주문일로부터 7일내로 배송 부탁드립니다.","delivery-area":"화성시 센터","arrived-area":"강릉 센터","delivery-person":"배송 담당자" } | 작성된 AI ID
+AI 등록 | POST | /api/ai | 배송담당자 | { 
+"order-id": "order-id",
+"depart-id":"출발허브 ID",
+"transitPoint":"경유지"
+"arrive-id":"도착허브 ID",
+"delivery_status":"배송시작",
+"delivery_address":"배송주소",
+"recipient-id": "수령인 ID",
+"recipient_slack_id":"수령인 slack ID"
+"company_delivery_manager":"배송 담당자"
+"product-name": "소고기 3kg",
+"product-quantity": "수량"
+"request-notes": "요청사항"
+ }  | 작성된 AI ID
 AI 저장 | POST | /api/ai/save | 배송담당자 | { "ai-id": "ai-id" } | 저장된 AI ID
 
 
