@@ -12,10 +12,10 @@
 # 배송담당자 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-배송담당자 지정 | POST | /api/deliverys/{delivery_id} | 허브관리자, 배송담당자 |{ "delivery_id":"","user_id":"" } | json { "is_working": "0",  "user_id": "배송담당자 ID", "product_name": "상품명","hub_id":"" }
+배송담당자 지정 | POST | /api/deliverys/{delivery_id} | 허브관리자, 배송담당자 |{ "delivery_id":"", "user_id":"" } |{ "is_working": "0", "user_id": "배송담당자 ID", "product_name": "상품명", "hub_id":"" }
 배송담당자 조회 | GET | /api/deliverys/{user_id} | 허브관리자,업체관리자,배송담당자 |{ "user_id":""} | json { "hub_id"=,"managers_type"=,"sequence":"","is_working": }
-배송담당자 상태 수정 | PATCH | /api/deliverys/{delivery_id} | 허브관리자,업체관리자,배송담당자 |{"is_working": "1", "user_id":"", } | json { {"is_working": "0", "sequence":"", }
-배송담당자 전체조회 | GET | /api/deliverys/page=1&size=8&sortBy=createAt&isAsc=true |   |   |{ "hub_id"=,"managers_type"=,"sequence":"","is_working": }
+배송담당자 상태 수정 | PATCH | /api/deliverys/{delivery_id} | 허브관리자,업체관리자,배송담당자 |{"is_working": "1", "user_id":"", } |{"is_working": "0", "sequence":"",}
+배송담당자 전체조회 | GET | /api/deliverys/page=1&size=8&sortBy=createAt&isAsc=true |   |   |{ "hub_id"=, "managers_type"=, "sequence":"", "is_working": }
 배송담당자 삭제 | DELETE | /api/deliverys/{hub_id}/{user_id} | 허브관리자,업체담당자, |{"hub_id":" ", "user_id":" ", } | 삭제 내용
 
 
