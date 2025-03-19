@@ -325,7 +325,7 @@ camelCase | 변수,함수,메소드
 UPPER_CASE | 상수변수
 
 <h3>mapper 사용시</h3>
-```jsx
+<code>
 // ex)
 public class slacksMapper {
 
@@ -337,7 +337,7 @@ public class slacksMapper {
 	public static SlacksCreateResponseDto entityToCreateResponseDto(Slacks slacks) {
 		// Entity를 Dto로 변환시
 	}
-```
+</code>
 </details>
 
   <summary>Flow Chart</summary>
