@@ -36,12 +36,13 @@
 | 슬랙 상태 변경 | PUT    | /api/slacks/status                                                        | 마스터관리자      | `{ "send_status": "발송완료" }`                                                                | 수정된 슬랙메시지 정보 |
 
 # 허브 API
-| 기능         | Method | URL                       | 접근권한                               | request                                                                                                                      | response         |
-|--------------|--------|---------------------------|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------|------------------|
-| 허브 등록     | POST   | /api/hubs/create          | 마스터관리자                             | `{“hub_name”:“화성시 센터“,”address”:“경기도 화성시 21”,“latitude”:“37.0895”,“longitude”:“37.9102”}`                           | 작성된 허브 정보 |
-| 허브 단 건 조회 | GET    | /api/hubs/read           | 마스터관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                                         | 허브 단 건 내용  |
-| 허브 수정     | PATCH  | /api/hubs/update/{id}     | 마스터관리자, 업체중앙담당자           | `{“hub_name”:“화성물류 센터“}`                                                                                               | 수정된 허브 내용 |
-| 허브 전체 조회 | GET    | /api/hubs/search         | 마스터관리자, 업체중앙담당자, 배송팀장 | `{“searchText”:“”,“sort”:“createdAt,updatedAt”,“page”:1,“size”:10}`                                                          | 허브 전체 정보   |
+기능 | Method | URL | 접근권한 | request | response
+-- | -- | -- | -- | -- | --
+허브 등록 | POST | /api/hubs | 마스터관리자 | {“hub_name”:“화성시 센터“,”address”:“경기도 화성시 21”,“latitude”:“37.0895”,“longitude”:“37.9102”} | 작성된 허브 정보
+허브 단 건 조회 | GET | /api/hubs | 마스터관리자,허브관리자, 업체담당자, 배송담당자 | {"hub_id": 1} | 허브 단 건 내용
+허브 수정 | PATCH | /api/hubs/{id} | 마스터관리자 | {“hub_name”:“화성물류 센터“} | 수정된 허브 내용
+허브 전체 조회 | GET | /api/hubs/search | 마스터관리자,허브관리자, 업체담당자, 배송담당자 | {“searchText”:“화성”,“sort”:“createdAt,updatedAt”,“page”:1,“size”:10} | 허브 리스트
+허브 삭제 | DELETE | /api/hubs/{id} |   |   |  
 
 # 이동정보 API
 | 기능            | Method | URL                           | 접근권한                               | request                                                                                              | response                |
