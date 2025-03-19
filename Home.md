@@ -312,16 +312,12 @@ AI 저장 | POST | /api/ai/save | 배송담당자 | {"ai-id": "ai-id"} | 저장�
 <h3>PR</h3>
  <img src="https://private-user-images.githubusercontent.com/64643668/421723816-8766fa69-f8d6-49c5-8982-6feee6793dd1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDIzNjY5MjQsIm5iZiI6MTc0MjM2NjYyNCwicGF0aCI6Ii82NDY0MzY2OC80MjE3MjM4MTYtODc2NmZhNjktZjhkNi00OWM1LTg5ODItNmZlZWU2NzkzZGQxLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTAzMTklMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUwMzE5VDA2NDM0NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU4MDIzMTU4M2FmMmY4ZWIzNjY2MWRmZTIxMjUzNGFmODlhODMwODZmMjVhMGQwYTZmNjUzZTQzZjUwYjBjZDImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.60ugbGmbhz4h-m_nlRgtWmb40mwNBMjhcPSASh0qGS0" alt="image5">
 
-<h3>Commit 작성</h3>
-<p>[feat #3] 간단한 설명</p>
-<pre><code>
+<h2>코드 컨벤션</h2>
+<code>
 1. release : 배포용 (main)
 2. develop: develop 브랜치 (개발)
 3. feature: 기능 개발 브랜치 (feat/도메인명-기능) 
-</code></pre>
-1. release : 배포용 (main)
-2. develop: develop 브랜치 (개발)
-3. feature: 기능 개발 브랜치 (feat/도메인명-기능) 
+</code>
 
 구분 | JAVA
 -- | --
@@ -329,7 +325,20 @@ PascalCase | 클래스,Exception
 camelCase | 변수,함수,메소드
 UPPER_CASE | 상수변수
 
+mapper 사용시 
+```jsx
+// ex)
+public class slacksMapper {
 
+	public static Slacks slacksCreateRequestDtoToEntity(
+		SlacksCreateRequestDto slacksCreateRequestDto) {
+		// Dto를 Entity로 변환시 // 어떤 Dto인지 써주기
+	}
+
+	public static SlacksCreateResponseDto entityToCreateResponseDto(Slacks slacks) {
+		// Entity를 Dto로 변환시
+	}
+```
 </body>
 </html>
 
