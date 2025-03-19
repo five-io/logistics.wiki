@@ -368,4 +368,7 @@ Spring Boot Entity 생성 시
 
 
 </details>
-
+<details>
+  <summary>우선순위</summary>
+ 
+</details>
