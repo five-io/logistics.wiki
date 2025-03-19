@@ -338,6 +338,19 @@ public class slacksMapper {
 		// Entity를 Dto로 변환시
 	}
 </code></pre>
+
+---
+
+## ERD & 데이터베이스 
+
+Spring Boot Entity 생성 시
+@Table(name = "명명된 테이블명")
+@Column(name = "명명된 칼럼명")
+@Table(name = "명명된 테이블명")
+@Column(name = "명명된 칼럼명")
+반드시 설정
+
+---
 </details>
 <details>
   <summary>Flow Chart</summary>
