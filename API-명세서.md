@@ -23,7 +23,6 @@
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
 슬랙 등록 | POST | /api/slacks | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | {"user-id": "1","receive-id": "receive-id","order-id": "order-id","message": "test1","delivery-time": "2025-06-03T01:06:44"} | 작성된 슬랙메시지 번호
--- | -- | -- | -- | -- | --
 슬랙 검색 | GET | /api/slacks/search?query={query}&page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | {"query": "검색키워드", "page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" } | 슬랙메시지 검색 리스트
 슬랙 조회 | GET | /api/slacks/page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | {"page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" } | 슬랙(단건) 조회
 슬랙 삭제 | DELETE | /api/slacks/{id} | 마스터관리자 | { "id": "slack-id" } | 삭제된 슬랙메시지 번호
