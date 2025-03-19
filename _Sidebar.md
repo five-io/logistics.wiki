@@ -10,5 +10,6 @@
             <li><a href="https://github.com/five-io/logistics/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98"> 🖊️ 컨벤션</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/Flow-Chart"> 🧷 Flow Chart</a> </li>
             <li><a href="https://www.notion.so/teamsparta/Study-Share-1b32dc3ef51480b0895ed001750c29ba"> ✏️ Study Share</a> </li>
+            <li><a href="https://github.com/five-io/logistics/wiki/%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84"> 🤔 우선순위</a> </li>
         </ul>
 <br/>
