@@ -35,18 +35,6 @@
 | 슬랙 삭제      | DELETE | /api/slacks/delete/{id}                                                   | 마스터관리자      | `{ "id": "slack-id" }`                                                                         | 삭제된 슬랙메시지 번호 |
 | 슬랙 상태 변경 | PUT    | /api/slacks/status                                                        | 마스터관리자      | `{ "send_status": "발송완료" }`                                                                | 수정된 슬랙메시지 정보 |
 
-
-
-
-
-
-
-
-
-
-
-
-
 # 허브 API
 | 기능         | Method | URL                       | 접근권한                               | request                                                                                                                      | response         |
 |--------------|--------|---------------------------|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------|------------------|
@@ -74,23 +62,36 @@
 | 주문 전체 조회 | GET    | /api/orders/search           | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“order_id”:22,“sort”:“createdAt,updatedAt,asc”,“page”:1,“size”:10}`                   | 주문 전체 정보   |
 
 # 배송 API
-| 기능        | Method | URL                                                                   | 접근권한                                           | request                                                                                                                                           | response         |
-|------------|--------|-----------------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
-| 배송 등록    | POST   | /api/deliveries/{orderId}                                             | 마스터관리자                                       | `{“deliveryAddress”:“서울시 송파구“,”recipientId”:3,“recipientSlackId”:“test”}`                                                                   | 작성된 배송 정보 |
-| 배송 단건 조회 | GET    | /api/deliveries/{id}?page=1&size=8&sortBy=createAt&isAsc=true        | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                                                              | 배송 리스트       |
-| 배송 전체 조회 | GET    | /api/search/deliveries?deliveryStatus=&page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                                                              | 배송 상세 정보    |
-| 배송 수정    | PATCH  | /api/deliveries/{deliveryId}                                         | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“,”recipientSlackId”:“test2”,“companyDeliveryManager”:“홍길동“,”companyDeliveryManagerSlackId”:“홍길동SlackId”}`       | 수정된 배송 정보 |
-| 배송 삭제    | DELETE | /api/deliveries/{deliveryId}                                         | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                                                              | 배송 삭제 결과   |
+<html>
+<body>
+<!--StartFragment-->
+기능 | Method | URL | 접근권한 | request | response
+-- | -- | -- | -- | -- | --
+배송 등록 | POST | /api/deliveries/{orderId} | 마스터관리자 | {“deliveryAddress”:“서울시 송파구“,”recipientId”:3,“recipientSlackId”:“test”} | 작성된 배송 정보
+배송 단건 조회 | GET | /api/deliveries/{id}?page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 리스트
+배송 전체 조회 | GET | /api/search/deliveries?deliveryStatus=&page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 상세 정보
+배송 수정 | PATCH | /api/deliveries/{deliveryId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {“deliveryStatus”:“배송시작“,”recipientSlackId”:“test2”,“companyDeliveryManager”:“홍길동“,”companyDeliveryManagerSlackId”:“홍길동SlackId”} | 수정된 배송 정보
+배송 삭제 | DELETE | /api/deliveries/{deliveryId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 삭제 결과
+
+<!--EndFragment-->
+</body>
+</html>
 
 # 배송 경로 API
-| 기능         | Method | URL                                                                                             | 접근권한                                           | request                                                                                             | response             |
-|-------------|--------|-------------------------------------------------------------------------------------------------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------|----------------------|
-| 배송 경로 조회  | GET    | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}` | 배송 경로 관련 경로 리스트 |
-| 배송 경로 상세  | GET    | /api/delivery-routes/{deliveryRouteId}| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 상세 내용   |
-| 배송 경로 생성  | POST   | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“,”arrivalDate”:“2023-03-10”,“desc”:“설명“}`| 작성된 배송 경로 내용 |
-| 배송 경로 수정  | PATCH  | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{“deliveryStatus”:“배송시작“}` | 수정된 배송 경로 정보 |
-| 배송 경로 삭제  | DELETE | /api/delivery-routes/{deliveryRouteId}| 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | `{}`                                                                                                  | 배송 경로 삭제 결과   |
+<html>
+<body>
+<!--StartFragment-->
+기능 | Method | URL | 접근권한 | request | response
+-- | -- | -- | -- | -- | --
+배송 경로 조회 | GET | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 경로 관련 경로 리스트
+배송 경로 상세 | GET | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 경로 상세 내용
+배송 경로 생성 | POST | /api/delivery-routes/{deliveryId}?page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {“deliveryStatus”:“배송시작“,”arrivalDate”:“2023-03-10”,“desc”:“설명“} | 작성된 배송 경로 내용
+배송 경로 수정 | PATCH | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {“deliveryStatus”:“배송시작“} | 수정된 배송 경로 정보
+배송 경로 삭제 | DELETE | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 경로 삭제 결과
 
+<!--EndFragment-->
+</body>
+</html>
 # AI API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
