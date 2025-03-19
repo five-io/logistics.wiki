@@ -39,6 +39,7 @@
 <details>
   <summary>API 명세서</summary>
 ---
+
 ### 사용자 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
