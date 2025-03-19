@@ -370,7 +370,6 @@ Spring Boot Entity 생성 시
 </details>
 <details>
   <summary>우선순위</summary>
- 최우선 순위    우선 순위     하위 순위
 
 양수영
 
@@ -410,15 +409,15 @@ Spring Boot Entity 생성 시
 
 ## 인증인가 api
 
-- [x]  로그인 api
+- [x]  **로그인 api**
 - [ ]  **로그아웃  api**
 
 ## 허브 api
 
-- [x]  허브 생성 api
-- [x]  허브 단 건 조회 api
-- [x]  허브 전체 조회 api
-- [x]  허브 수정 api
+- [x]  **허브 생성 api**
+- [x]  **허브 단 건 조회 api**
+- [x]  **허브 전체 조회 api**
+- [x]  **허브 수정 api**
 - [ ]  **허브 삭제 api**
 
 ## 이동정보 관리api
@@ -431,7 +430,7 @@ Spring Boot Entity 생성 시
 
 ## 주문 api
 
-- [ ]  주**문 생성 api**
+- [ ]  **주문 생성 api**
 - [x]  **주문 리스트 조회 (검색) api**
 - [x]  **주문 단건 조회 api**
 - [ ]  **주문 수정 api**
