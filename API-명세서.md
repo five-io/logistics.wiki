@@ -1,22 +1,22 @@
 # 사용자 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-회원가입 | POST | /api/users/signup | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "role": "ROLE_MASTER""hub_id":{id} } | 회원가입내역
-로그인 | POST | /api/users/login | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | json { "username": "test0311", "password": "Test0311@" } | jwt
+회원가입 | POST | /api/users/signup | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 |{ "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "role": "ROLE_MASTER""hub_id":{id} } | 회원가입내역
+로그인 | POST | /api/users/login | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 |{ "username": "test0311", "password": "Test0311@" } | jwt
 로그아웃 | POST | /api/users/logout | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | 없음 | "로그아웃 완료 내용"
-회원정보 수정 | PATCH | /api/users/{id} | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | json { "username": "test0311", "name": "tester", "slack_id": "" } | "수정 완료 내용"
-회원 탈퇴 | DELETE | /api/users/resign/{id} | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | json { "slack_id": "" } | "회원 탈퇴 내용"
-회원정보 조회 | GET | /api/users/{id} | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | jwt | json { "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "createdAt": "" }
+회원정보 수정 | PATCH | /api/users/{id} | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 |{ "username": "test0311", "name": "tester", "slack_id": "" } | "수정 완료 내용"
+회원 탈퇴 | DELETE | /api/users/resign/{id} | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 |{ "slack_id": "" } | "회원 탈퇴 내용"
+회원정보 조회 | GET | /api/users/{id} | 마스터관리자, 허브관리자, 배송담당자, 업체관리자 | jwt |{ "username": "test0311", "password": "Test0311@", "name": "tester", "slack_id": "", "createdAt": "" }
 회원정보 정렬 조회 | GET | /api/users?page=1&size=1&sortBy=createAt&isAsc=true | 마스터관리자 | 없음 | 조회된 회원 정보 목록
 
 # 배송담당자 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-배송담당자 지정 | POST | /api/deliverys/{delivery_id} | 허브관리자, 배송담당자 | json { "delivery_id":"","user_id":"" } | json { "is_working": "0",  "user_id": "배송담당자 ID", "product_name": "상품명","hub_id":"" }
-배송담당자 조회 | GET | /api/deliverys/{user_id} | 허브관리자,업체관리자,배송담당자 | json { "user_id":""} | json { "hub_id"=,"managers_type"=,"sequence":"","is_working": }
-배송담당자 상태 수정 | PATCH | /api/deliverys/{delivery_id} | 허브관리자,업체관리자,배송담당자 | json {"is_working": "1", "user_id":"", } | json { {"is_working": "0", "sequence":"", }
-배송담당자 전체조회 | GET | /api/deliverys/page=1&size=8&sortBy=createAt&isAsc=true |   |   | json { "hub_id"=,"managers_type"=,"sequence":"","is_working": }
-배송담당자 삭제 | DELETE | /api/deliverys/{hub_id}/{user_id} | 허브관리자,업체담당자, | json {"hub_id":" ", "user_id":" ", } | 삭제 내용
+배송담당자 지정 | POST | /api/deliverys/{delivery_id} | 허브관리자, 배송담당자 |{ "delivery_id":"","user_id":"" } | json { "is_working": "0",  "user_id": "배송담당자 ID", "product_name": "상품명","hub_id":"" }
+배송담당자 조회 | GET | /api/deliverys/{user_id} | 허브관리자,업체관리자,배송담당자 |{ "user_id":""} | json { "hub_id"=,"managers_type"=,"sequence":"","is_working": }
+배송담당자 상태 수정 | PATCH | /api/deliverys/{delivery_id} | 허브관리자,업체관리자,배송담당자 |{"is_working": "1", "user_id":"", } | json { {"is_working": "0", "sequence":"", }
+배송담당자 전체조회 | GET | /api/deliverys/page=1&size=8&sortBy=createAt&isAsc=true |   |   |{ "hub_id"=,"managers_type"=,"sequence":"","is_working": }
+배송담당자 삭제 | DELETE | /api/deliverys/{hub_id}/{user_id} | 허브관리자,업체담당자, |{"hub_id":" ", "user_id":" ", } | 삭제 내용
 
 
 # 슬랙 API
@@ -85,26 +85,26 @@ AI 저장 | POST | /api/ai/save | 배송담당자 | {"ai-id": "ai-id"} | 저장�
 # 업체 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-업체등록 | POST | /api/companys | 마스터관리자, 허브관리자 | json { "company_name": "업체명", "company_type": "업체타입", "hub_id": "허브id", "company_adress": "업체주소" } | 작성된 업체 번호
-업체 검색 | GET | /api/companys/search | 마스터관리자, 허브관리자, 배송담당자 | json { "query": "검색키워드", "page": "페이지번호", "size": "데이터수", "sortBy": "정렬기준", "isAsc": "정렬순서" } | 업체검색 리스트
+업체등록 | POST | /api/companys | 마스터관리자, 허브관리자 |{ "company_name": "업체명", "company_type": "업체타입", "hub_id": "허브id", "company_adress": "업체주소" } | 작성된 업체 번호
+업체 검색 | GET | /api/companys/search | 마스터관리자, 허브관리자, 배송담당자 |{ "query": "검색키워드", "page": "페이지번호", "size": "데이터수", "sortBy": "정렬기준", "isAsc": "정렬순서" } | 업체검색 리스트
 업체 단건 조회 | GET | /api/companys/{companyId} | 마스터관리자, 허브관리자, 배송담당자 | {} | 업체(단건) 조회
-업체 수정 | PATCH | /api/companys/{companyId} | 마스터관리자, 허브관리자 | json { "companyId": "업체id"company_type": "업체타입"... } | 수정된 업체 내용
+업체 수정 | PATCH | /api/companys/{companyId} | 마스터관리자, 허브관리자 |{ "companyId": "업체id"company_type": "업체타입"... } | 수정된 업체 내용
 업체 삭제 | DELETE | /api/companys/{companyId} | 마스터관리자, 허브관리자 | {} | {”status”: “200”,”data” : null}
 
 # 상품 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-상품등록 | POST | /api/products | 마스터관리자, 허브관리자, 업체담당자 | json { "hub_id": "허브ID", "product_name": "상품명", "product_detail": "상품내용", "company_id": "업체ID" } | 작성된 상품 번호
-상품 검색 | GET | /api/products/search | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | json { "query": "검색키워드", "page": "페이지번호", "size": "데이터수", "sortBy": "정렬기준", "isAsc": "정렬순서" } | 상품검색 리스트
+상품등록 | POST | /api/products | 마스터관리자, 허브관리자, 업체담당자 |{ "hub_id": "허브ID", "product_name": "상품명", "product_detail": "상품내용", "company_id": "업체ID" } | 작성된 상품 번호
+상품 검색 | GET | /api/products/search | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 |{ "query": "검색키워드", "page": "페이지번호", "size": "데이터수", "sortBy": "정렬기준", "isAsc": "정렬순서" } | 상품검색 리스트
 상품 단건 조회 | GET | /api/products/{productId} | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | {} | 상품(단건) 조회
-상품 수정 | PATCH | /api/products/{productId} | 마스터관리자, 허브관리자, 업체담당자 | json { "productId": "상품ID","product_name": "상품명", ... } | 수정된 상품 내용
+상품 수정 | PATCH | /api/products/{productId} | 마스터관리자, 허브관리자, 업체담당자 |{ "productId": "상품ID","product_name": "상품명", ... } | 수정된 상품 내용
 상품 삭제 | DELETE | /api/products/{productId} | 마스터관리자, 허브관리자 | {} | {”status”: “200”,”data” : null}
 
 # 재고 API
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-재고 등록 | POST | /api/stocks | 마스터관리자, 허브관리자, 업체담당자 | json { "product_id": 3, "quantity": 100 } | 작성된 재고 내용
-재고 조회 | GET | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 | json { "product_id": 3 } | 재고 단 건 내용
-재고 수정 | PUT | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자 | json { "quantity": 50 } | 수정된 재고 내용
+재고 등록 | POST | /api/stocks | 마스터관리자, 허브관리자, 업체담당자 |{ "product_id": 3, "quantity": 100 } | 작성된 재고 내용
+재고 조회 | GET | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 |{ "product_id": 3 } | 재고 단 건 내용
+재고 수정 | PUT | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자 |{ "quantity": 50 } | 수정된 재고 내용
 재고 삭제 | DELETE | /api/stocks/{stokId} | 마스터관리자, 허브관리자 | {} | {”status”: “200”,”data” : null}
 재고 전체 조회 | GET | /api/stocks | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 | {} | 재고 전체 내용
