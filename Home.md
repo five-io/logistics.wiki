@@ -34,7 +34,7 @@
 <details>
   <summary>테이블 명세서</summary>
 
-<h1>1. 사용자 (p_users)</h1>
+<h3>1. 사용자 (p_users)</h3>
 
 필드 이름 | 데이터 타입 | 설명
 -- | -- | --
@@ -44,7 +44,7 @@ role | ENUM | 사용자 역할(master,  delivery_manager, company_manager, custo
 username | VARCHAR(100) | 유저 이름
 password | VARCHAR(100) | 사용자 비밀번호
 
-2. 배송담당자 (p_delivery_managers)
+<h3>2. 배송담당자 (p_delivery_managers)</h3>
 
 필드 이름 | 데이터 타입 | 설명
 -- | -- | --
@@ -53,9 +53,120 @@ managers_type | VARCHAR(255) | 배송담당자 타입 (허브, 업체)
 sequence | VARCHAR(100) | 배송순번
 is_working | BOOLEAN | 현재상태
 
-3. 슬랙 (p_slacks)
+<h3>3. 슬랙 (p_slacks)</h3>
 
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+user_id | LONG | 사용자 ID
+slack_id | UUID | 슬랙 ID
+order_id | UUID | 주문 ID
+receive_id | UUID | 수신 ID
+message | TEXT | 메시지
+send_status | ENUM | 발송 상태
 
+<h3>4. 업체 (p_companys)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+company_id | UUID | 업체 ID
+hub_id | UUID | 사용자 비밀번호
+company_name | VARCHAR(255) | 업체 이름
+company_type | ENUM | 업체 종류 (생산, 수령)
+company_address | VARCHAR(255) | 업체 주소
+
+<h3>5. 상품 (p_products)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+product_id | UUID | 상품 ID
+hub_id | UUID | 허브 ID
+company_id | UUID | 업체 ID
+product_name | VARCHAR(255) | 상품 이름
+product_detail | VARCHAR(255) | 상품 설명
+product_price | DOUBLE | 상품가격
+product_type | ENUM | 상품타입
+
+<h3>6. 재고관리 (p_stocks)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+product_id | UUID | 상품 ID
+quantity | BIGINT | 수량
+
+<h3>7. 배송경로 (p_delivery_routes)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+delivery_routes_id | UUID | 배송경로 ID
+delivery_id | UUID | 배송 ID
+delivery_manager_id | LONG | 배송담당자 ID
+sequence | INT | 시퀀스 (배송 경로 상 허브의 순번)
+depart_hub_id | UUID | 출발허브 ID
+arrive_hub_id | UUID | 도착허브 ID
+estimated_distance_km | DOUBLE | 예상 거리
+estimated_duration_min | LONG | 예상 소요시간
+actual_distance_km | DOUBLE | 실제 거리
+actual_duration_min | LONG | 실제 소요시간
+delivery_status | ENUM | 현재 상태
+
+<h3>8. 이동정보관리 (p_locations)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+loacation_id | UUID | 이동정보 ID
+depart_id | UUID | 출발허브 ID
+arrive_id | UUID | 도착허브 ID
+taken_time | LONG | 소요시간
+distance | DOUBLE | 이동거리
+
+<h3>9. 허브 (p_hubs)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+hub_id | UUID | 이동정보 ID
+hub_name | VARCHAR(100) | 출발허브 ID
+address | VARCHAR(100) | 도착허브 ID
+latitude | DOUBLE | 소요시간
+longitude | DOUBLE | 이동거리
+
+<h3>10. 주문 (p_orders)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+order_id | UUID | 주문 ID
+requester_company_id | UUID | 요청업체 ID
+receiver_company_id | UUID | 수령업체 ID
+product_id | UUID | 상품 ID
+quantity | BIGINT | 수량
+request_notes | VARCHAR(100) | 요청사항
+total_price | DOUBLE | 총 금액
+
+<h3>11. 배송 (p_deliveries)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+delivery_id | UUID | 배송 ID
+order_id | UUID | 주문 ID
+depart_hub_id | UUID | 출발허브 ID
+arrive_hub_id | UUID | 목적지허브 ID
+delivery_status | ENUM | 현재상태
+delivery_address | VARCHAR(100) | 배송지주소
+recipient_name | VARCHAR(100) | 수령인 이름
+recipient_slack_id | VARCHAR(100) | 수령인 슬랙 ID
+company_delivery_manager_id | LONG | 업체배송 담당자
+
+<h3>12. AI (p_ais)</h3>
+
+필드 이름 | 데이터 타입 | 설명
+-- | -- | --
+ai_id | UUID | AI ID
+order_id | UUID | 주문 ID
+order_person | VARCHAR(100) | 주문 담당자
+product_info | VARCHAR(100) | 상품 정보
+requests | VARCHAR(100) | 요청 사항
+delivery_area | VARCHAR(100) | 발송지
+arrived_area | VARCHAR(100) | 도착지
+delivery_person | VARCHAR(100) | 배송 담당자
 
 </details>
 
