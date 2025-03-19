@@ -371,6 +371,8 @@ Spring Boot Entity 생성 시
 <details>
   <summary>우선순위</summary>
 
+
+
 양수영
 
 ## 슬랙 api
