@@ -391,7 +391,6 @@ Spring Boot Entity 생성 시
 ### **AI api**
 
 - [ ] 🔴 **AI 생성 api** 
-- [ ] 🟡 **AI 저장 api** 
 
 이태훈
 
