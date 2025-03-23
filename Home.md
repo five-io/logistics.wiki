@@ -370,6 +370,10 @@ Spring Boot Entity 생성 시
 
 </details>
 <details>
+  <summary>도메인별 전략</summary>
+
+</details>
+<details>
   <summary>우선순위</summary>
 <br>
 <br>
