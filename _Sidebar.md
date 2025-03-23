@@ -8,7 +8,7 @@
             <li><a href="https://github.com/five-io/logistics/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C"> 🔎 API 명세서</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EC%84%9C"> 🗃️ 인프라 설계서</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98"> 🖊️ 컨벤션</a> </li>
-            <li><a href="https://github.com/five-io/logistics/wiki/Flow-Chart"> 🧷 Flow Chart</a> </li>
+            <li><a href="https://github.com/five-io/logistics/wiki/Flow-Chart"> ⛓️ Flow Chart</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8%EB%B3%84-%EC%A0%84%EB%9E%B5"> ⚔️ 도메인별 전략</a> </li>
             <li><a href="https://www.notion.so/teamsparta/Study-Share-1b32dc3ef51480b0895ed001750c29ba"> ✏️ Study Share</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84"> 🤔 우선순위</a> </li>
