@@ -20,13 +20,13 @@
 
 
 ### 슬랙 API
-기능 | Method | URL | 접근권한 | request | response
+기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-슬랙 등록 | POST | /api/slacks | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | {"user-id": "1","receive-id": "receive-id","order-id": "order-id","message": "test1","delivery-time": "2025-06-03T01:06:44"} | 작성된 슬랙메시지 번호
-슬랙 검색 | GET | /api/slacks/search?query={query}&page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | {"query": "검색키워드", "page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" } | 슬랙메시지 검색 리스트
+슬랙 등록 | POST | /api/slacks | 마스터관리자, 허브관리자, 배송담당자, 업체담당자 | {  "order-id": "12345678-9e53-48c4-bbc7-2425ec691888",  "depart-hub-name":"수원 허브",  "transit-point":"천안 허브",  "arrive-hub-name":"대전 허브",  "delivery-address":"대전광역시 중구",  "recipient-name": "문고은",  "recipient-slack-id":"01012345678",  "company-delivery-manager":"김민경",  "product-name": "랍스터 3kg",  "product-quantity": 3,  "request-notes": "긴급! 빠른배송 부탁드립니다."} | 작성된 슬랙메시지 번호
 슬랙 조회 | GET | /api/slacks/page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | {"page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" } | 슬랙(단건) 조회
-슬랙 삭제 | DELETE | /api/slacks/{id} | 마스터관리자 | { "id": "slack-id" } | 삭제된 슬랙메시지 번호
-슬랙 상태 변경 | PUT | /api/slacks/status | 마스터관리자 | { "send_status": "발송완료" } | 수정된 슬랙메시지 정보
+슬랙 검색 | GET | /api/slacks/search?query={query}&page={page}&size={size}&sort={sort}&orderby={orderby} | 마스터관리자 | {"page": "0", "size": "10", "sort": "CREATED", "orderby": "DESC" "transit-point": "천안 허브","company-delivery-manager": "김민경"} | 슬랙메시지 검색 리스트
+슬랙 상태 변경 | PUT | /api/slacks/status | 마스터관리자 | {   "order-id": "12345678-9e53-48c4-bbc7-2425ec691710",  "send-status": "SEND_FAILURE} | 수정된 슬랙메시지 정보
+슬랙 삭제 | DELETE | /api/slacks/{id} | 마스터관리자 |   | 삭제된 슬랙메시지 번호
 
 ### 허브 API
 기능 | Method | URL | 접근권한 | request | response
@@ -80,7 +80,6 @@
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
 AI 등록 | POST | /api/ai | 배송담당자 | { "order-id": "order-id","depart-id":"출발허브 ID","transitPoint":"경유지","arrive-id":"도착허브 ID","delivery_status":"배송시작","delivery_address":"배송주소","recipient-id": "수령인 ID","recipient_slack_id":"수령인 slack ID","company_delivery_manager":"배송 담당자","product-name": "소고기 3kg","product-quantity": "수량","request-notes": "요청사항" } | 작성된 AI ID
-AI 저장 | POST | /api/ai/save | 배송담당자 | {"ai-id": "ai-id"} | 저장된 AI ID
 
 
 ### 업체 API
