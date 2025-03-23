@@ -1,7 +1,7 @@
 <h1> 🪄 S.A Links </h1>
         <ul>
             <li><a href="https://teamsparta.notion.site/5-I-O-1b12dc3ef51480f392b7c224196b5cae"> 😺 Notion</a> </li>
-            <li><a href="https://github.com/five-io/logistics/wiki/%EC%97%90%EA%B7%B8%EB%A6%AC%EA%B1%B0%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EB%8F%84"> 📏 에그리거트 구조도</a> </li>
+            <li><a href="https://github.com/five-io/logistics/wiki/%F0%9F%93%8F-%EC%97%90%EA%B7%B8%EB%A6%AC%EA%B1%B0%ED%8A%B8-%EA%B5%AC%EC%A1%B0%EB%8F%84"> 📏 에그리거트 구조도</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-&-%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4"> 🤹🏻 도메인 다이어그램 & 역할 분담</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/ERD-%EB%AA%85%EC%84%B8%EC%84%9C"> 🛠️ ERD 명세서</a> </li>
             <li><a href="https://github.com/five-io/logistics/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C"> 🗓️ 테이블 명세서</a> </li>
