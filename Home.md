@@ -1,7 +1,122 @@
-### 프로젝트 개요 및 목적
+# 🚛 [five-io] logistics: MSA 기반 물류 관리 시스템
+<br>
 
+### 🦖 프로젝트 소개
+**logistics**는 MSA 기반의 B2B 물류 및 배송 관리 플랫폼으로,<br>
+물류 운영을 효율적으로 관리하고 자동화하는 것을 목표로 합니다.
 
-### 주요기능 설명
+<br>
+
+### 🧐 기술적 목표
+- **RBAC(Role-Based Access Control)**을 통한 사용자 및 관리자 권한 관리
+- **JWT 기반 인증 및 데이터 암호화** 적용
+- **MSA 구조**를 활용하여 각 서비스 간 원활한 통신
+- **도메인 주도 개발(DDD)**을 기반으로 의존성을 낮춘 모듈 설계
+<br>
+
+### 😎 구현 목표
+- **우선순위 기반 API 개발** 및 테스트 시나리오 작성으로 `사용자 → 허브 → 주문 → 배송` 흐름을 명확하게 검증
+- **FeignClient**를 활용하여 모듈 간 필요한 부분만 통신하도록 구현
+- **공통 라이브러리 모듈**을 만들어 서브모듈에서 공통적으로 사용하는 라이브러리를 관리
+- **Docker Compose 환경 구축**으로 서비스 실행 과정 단순화
+- **Swagger 적용**을 통한 API 문서 자동화 및 효율적인 관리
+- **주문 시 Slack API 연동**으로 실시간 배송 알림 전송
+<br>
+
+---
+
+## 💁🏻 프로젝트 팀원
+<br>
+
+| <img src="https://github.com/user-attachments/assets/d7101f4b-94fe-482d-971c-cd24ce05bf9c" width="100%"> |
+|:--------------------------------------------------------------------------------------------------:|
+
+| 👑발표리더 | 👑테크리더 | 👑노션리더 | 👑팀리더 | 👑위키리더 |
+|:---:|:---:|:---:|:---:|:---:|
+| **이태훈** | **김민경** | **문고은** | **양수영** | **신예나** |
+| 사용자/담당자 담당 | 허브, 인증/인가 담당 | 배송, 주문 담당 | Slack, AI 담당 | 업체, 상품 담당 |
+
+<br>
+
+도움을 주신 분: 👏🏻 **최용석 튜터님** 👏🏻
+
+<br>
+
+---
+
+## 💻 개발 환경
+<br>
+
+| 분류             | 상세                     |
+|----------------|---------------------------|
+| **IDE**        | IntelliJ                    |
+| **Language**   | Java 17                     |
+| **Framework**  | Spring Boot 3.3.1, Spring Cloud 2003.0.3 |
+| **Repository** | PostgreSQL               	            |
+| **ORM** | JPA (Jakarta Persistence API)         	    |
+| **Query Builder** | QueryDSL 5.0.0             	    |
+| **Build Tool** | Gradle 8.8                   	    |
+| **Version Control** | Git, GitHub              	    |
+| **Containerization** | Docker           		    |
+| **API Documentation** | Swagger        		    |
+| **External API** | Gemini API, Slack API, KakaoMobility, Google API |
+| **Testing Tool** | IntelliJ HTTPClient |
+
+<br>
+
+---
+
+## 🛠 실행 방법
+<br>
+
+### 1️⃣ docker-compose 파일 설정
+`docker-compose.yml` 파일을 프로젝트 루트 디렉토리에 생성하고, 아래 형식에 맞춰 환경 변수를 설정합니다.
+
+```ini
+services:
+  postgres:
+    image: postgres:16
+    container_name: postgresql
+    restart: always
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: fiveio
+      POSTGRES_PASSWORD: 1234
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+volumes:
+  postgres_data:
+```
+
+<br>
+
+### 2️⃣ Docker Compose 실행
+
+```sh
+docker-compose up -d
+```
+
+<br>
+
+### 3️⃣ API 문서 확인 (Swagger)
+Swagger UI를 사용하여 API를 확인할 수 있습니다.
+
+```sh
+http://localhost:19090/swagger-ui.html
+```
+
+<br>
+
+---
+
+## 설계 산출물
+<br>
+
+설계 산출물은 시스템의 핵심 구조와 흐름을 정리하고 문서화한 결과물입니다.<br> 
+이를 통해 개발 팀은 시스템을 더 명확하게 이해하고, 향후 확장 및 유지보수를 용이하게 할 수 있습니다.
+<br>
 
 ### S.A Links
 
