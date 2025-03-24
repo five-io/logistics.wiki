@@ -375,6 +375,7 @@ Spring Boot Entity 생성 시
   <summary>도메인별 전략</summary>
 
 인증인가
+
 ![Image](https://github.com/user-attachments/assets/636d514a-93c1-43ee-9744-f2f17bdaf200)
 
 허브
