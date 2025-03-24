@@ -20,7 +20,6 @@
 배송담당자 전체조회 | GET | /api/users/page=1&size=8&sortBy=createAt&isAsc=true | 허브관리자,업체관리자,배송담당자 | { "hub_id"=,"managers_type"=,"sequence":"","is_working": } | json { "hub_id"=,"managers_type"=,"sequence":"","is_working": }
 배송담당자 삭제 | DELETE | /api/users/delivery-managers | 허브관리자,업체담당자, | {"hub_id":" ", "user_id":" ", } | 삭제 내용
 
-
 <h1>재고 API</h1>
 
 기능 | Method | URL | 접근권한 | Request | Response
@@ -31,7 +30,7 @@
 재고 삭제 | DELETE | /api/stocks/{stokId} | 마스터관리자, 허브관리자 |   |  
 재고 전체 조회 | GET | /api/stocks | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 |   | 재고 전체 내용
 
-슬랙 API
+<h1>슬랙 API</h1>
 
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
@@ -41,7 +40,7 @@
 슬랙 상태 변경 | PUT | /api/slacks/status | 마스터관리자 | {   "order-id": "12345678-9e53-48c4-bbc7-2425ec691710",  "send-status": "SEND_FAILURE} | 수정된 슬랙메시지 정보
 슬랙 삭제 | DELETE | /api/slacks/{id} | 마스터관리자 |   | 삭제된 슬랙메시지 번호
 
-허브 API
+<h1>허브 API</h1>
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
@@ -51,7 +50,7 @@
 허브 전체 조회 | GET | /api/hubs/search | 마스터관리자,허브관리자, 업체담당자, 배송담당자 | {“searchText”:“화성”,“sort”:“createdAt,updatedAt”,“page”:1,“size”:10} | 허브 리스트
 허브 삭제 | DELETE | /api/hubs/{id} | 마스터관리자 | {"hub_id": 1} | 허브 삭제 결과
 
-이동정보관리 API
+<h1>이동정보관리 API</h1>
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
@@ -61,7 +60,7 @@
 이동정보 삭제 | DELETE | /api/routes/{id} | 마스터관리자 | {} | 이동정보 삭제 결과
 이동정보 전체 조회 | GET | /api/routes/search | 마스터관리자, 업체중앙담당자, 배송팀장 | {“depart_id”:2,“page”:1,“size”:10} | 이동정보 전체 내용
 
-주문 API
+<h1>주문 API</h1>
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
@@ -72,7 +71,7 @@
 주문 전체 조회(검색) | GET | /api/orders?page=1&size=10&sortBy=createdAt&isAsc=true | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {  "requester-company-id": "공급 업체 ID",  "receiver-company-id": "수령 업체 ID",  "product-id": "상품 ID"} | OKMedia type*/*Controls Accept header.• Example Value• Schema{  ...  "content": [    {      "order-id": "주문 ID",      "requester-company-id": "공급 업체 ID",      "receiver-company-id": "수령 업체 ID",      "product-id": "상품 ID",      "quantity": 개수,      "request-notes": "요청 사항"    }  ],  ...}
 주문 취소 | DELETE | /api/orders/{id}/cancel | 마스터관리자, 허브관리자 | "id": “주문ID” |  
 
-배송 API
+<h1>배송 API</h1>
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
@@ -84,7 +83,7 @@
 배송 상태 조회 | GET | /api/deliveries/{id}/status | 마스터관리자, 허브관리자, 배송팀장 | "id": “배송ID” | 배송상태
 배송 취소 | DELETE | /api/deliveries/{id}/cancel | 마스터관리자, 허브관리자 | "id": “배송ID””user-id”: “사용자ID” |  
 
-배송 경로 API
+<h1>배송 경로 API</h1>
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
@@ -95,13 +94,13 @@
 배송 경로 삭제 | DELETE | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {} | 배송 경로 삭제 결과
 배송 경로 상태 변경 | PUT | /api/delivery-routes/ | 마스터관리자, 허브관리자, 업체중앙담당자, 배송팀장 | {“deliveryId": "1d2edfdssdfd","arrivedHubId":"sdfhubId"} |  
 
-AI API
+<h1>AI API</h1>
 
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
 AI 등록 | POST | /api/ais | 배송담당자 | { "order-id": "order-id","depart-id":"출발허브 ID","transitPoint":"경유지","arrive-id":"도착허브 ID","delivery_status":"배송시작","delivery_address":"배송주소","recipient-id": "수령인 ID","recipient_slack_id":"수령인 slack ID","company_delivery_manager":"배송 담당자","product-name": "소고기 3kg","product-quantity": "수량","request-notes": "요청사항" } | 생성된 AI 메세지와 AI ID
 
-업체 API
+<h1>업체 API</h1>
 
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
@@ -113,7 +112,7 @@ AI 등록 | POST | /api/ais | 배송담당자 | { "order-id": "order-id","depart
 주문상품업체조회 | GET | /api/companys/{companyId}/products | 마스터관리자, 허브관리자, 업체담당자 |   | {”arriveHubId”: “허브ID”"deliveryAddress": "배송주소"}
 상품ID조회 | GET | /api/companys/{companyId}/products/hub-id | 마스터관리자, 허브관리자, 업체담당자 |   | “hubID”
 
-상품 API
+<h1>상품 API</h1>
 
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
@@ -125,7 +124,7 @@ AI 등록 | POST | /api/ais | 배송담당자 | { "order-id": "order-id","depart
 주문상품조회 및 재고변경 | get | /api/products/order?productId={상품id}&receiverCompanyId={업체id}&quantity=100 | 마스터관리자, 허브관리자, 업체담당자 |   | {"deliveryAddress": "배송주소","requesterCompanyId": "상품업체ID", "departHubId": "출발허브ID","arriveHubId": "도착허브ID","productName": "상품명","productPrice": 3000.0,"productType": ON_SALE,"isOrderable": true}
 주문취소시 재고 수량 롤백 | put | /api/products/{producId}/rollback?quantity=300 | 마스터관리자, 허브관리자, 업체담당자 |   |  
 
-재고 API
+<h1>재고 API</h1>
 
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
