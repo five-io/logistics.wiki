@@ -81,7 +81,7 @@
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
-배송 경로 조회(검색) | GET | /api/delivery-routes/{deliveryId}?<br/>page=1&size=8&sortBy=createAt&isAsc=true | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {<br/>“delivery-status”: 현재상태,<br/>“delivery-manager”: 배송담당자ID<br/>} | 배송 경로 관련 경로 리스트
+배송 경로 조회(검색) | GET | /api/delivery-routes/{deliveryId}?<br/>page=1<br/>&size=8<br/>&sortBy=createAt<br/>&isAsc=true | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {<br/>“delivery-status”: 현재상태,<br/>“delivery-manager”: 배송담당자ID<br/>} | 배송 경로 관련 경로 리스트
 배송 경로 상세 | GET | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {} | 배송 경로 상세 내용
 배송 경로 생성 | POST | /api/delivery-routes | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {<br/>“deliveryResoponseDto”:“배송정보“,<br/>”deliveryManager”:“11”,<br/>“routeResponseDto”:“허브이동정보경로“<br/>} | 작성된 배송 경로 내용
 배송 경로 수정 | PATCH | /api/delivery-routes/{deliveryRouteId} | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {<br/>“actual_distance_km”: 실제거리,<br/>“actual_duration_min”: 실제소요시간,<br/>“delivery-manager”: 배송담당자 ID<br/>} | 수정된 배송 경로 정보
