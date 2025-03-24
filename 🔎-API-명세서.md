@@ -3,11 +3,11 @@
 
 | 기능 | Method | URL | 접근권한 | Request | Response  |
 |--|--|--|--|--|---|
-| 회원가입       | POST   | /api/users/signUp        | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{` <br/>`"username": "test0311",` <br/>`"password": "Test0311@", `<br/>`"name": "tester", `<br/>`"slackId": "123445", `<br/>`"role": "ROLE_MASTER", `<br/>`"hubId": "3fa85f64-5717-4562-b3fc-2c963f66afa6"`<br/>`}` | `"회원가입 완료"` |
-| 로그인        | POST   | /api/users/signIn           | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{`<br/>` "username": "test4", `<br/>`"password": "Abcd1234@" `<br/>`}` | `jwt`     |
+| 회원가입       | POST   | /api/users/signUp        | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{` <br/>`"username":"test0311",` <br/>`"password":"Test0311@", `<br/>`"name":"tester", `<br/>`"slackId":"123445", `<br/>`"role":"ROLE_MASTER", `<br/>`"hubId":"3fa85f64-5717-4562-b3fc-2c963f66afa6"`<br/>`}` | `"회원가입 완료"` |
+| 로그인        | POST   | /api/users/signIn           | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{`<br/>` "username":"test4", `<br/>`"password":"Abcd1234@" `<br/>`}` | `jwt`     |
 | 로그아웃      | POST   | /api/users/logout          | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | 없음                                                                                                                                                                                                                   | `"로그아웃 완료"` |
-| 회원정보 수정  | PATCH  | /api/users/{user_id}       | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `json`<br/>`{`<br/>` "username": "test0311", `<br/>`"password": "", `<br/>`"slackId": "", `<br/>`"hubId": "" `<br/>`}`                                                                                                          | `"수정 완료"` |
-| 회원 탈퇴     | DELETE | /api/users/resign/{user_id}       | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `json`<br/>`{ `<br/>`"slackId": "" `<br/>`}`                                                                                                                                                                                | `"회원 탈퇴 완료"` |
+| 회원정보 수정  | PATCH  | /api/users/{user_id}       | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{`<br/>` "username":"test0311", `<br/>`"password":"", `<br/>`"slackId":"", `<br/>`"hubId":"" `<br/>`}`                                                                                                          | `"수정 완료"` |
+| 회원 탈퇴     | DELETE | /api/users/resign/{user_id}       | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     |`{ `<br/>`"slackId": "" `<br/>`}`                                                                                                                                                                                | `"회원 탈퇴 완료"` |
 | 회원정보 조회  | GET    | /api/users/{user_id}       | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `jwt`                                                                                                                                                                                                                | `{ `<br/>`"username": "test4", `<br/>`"userId": 1, `<br/>`"slackId": "010-4234-5678", `<br/>`"hubId": "d0913844-3fe3-4527-bde1-c4d588b946f4", `<br/>`"role": "ROLE_DELIVERY_MANAGER", `<br/>`"createDate": "2025-03-24T11:34:43.432353" `<br/>`}` |
 | 회원정보 정렬 조회  | GET    | /api/users?page=1<br>&size=1<br>&sortBy=createAt<br>&isAsc=true            | 마스터관리자                                         | 없음                                                                                                                                                                                                                   | 조회된 회원 정보 목록 |
 
@@ -17,10 +17,10 @@
 
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
-배송담당자 지정 | POST | /api/users/delivery-managers | 허브관리자, <br/>배송담당자 | {<br/>"managersType":"Hub" <br/>} | json {<br/>"is_working": "0",  <br/>"user_id": "배송담당자 ID", <br/>"sequence":"",<br/>"is_working": },<br/>"hub_id":""}
-배송담당자 조회 | GET | /api/users/delivery-managers | 허브관리자,<br/>업체관리자,<br/>배송담당자 | jwt | json {  <br/>"hubId": "d0913844-3fe3-4527-bde1-c4d588b946f4",  <br/>"sequence": null,  <br/>"isWorking": false,  <br/>"managerType": "Company"<br/>}
+배송담당자 지정 | POST | /api/users/delivery-managers | 허브관리자, <br/>배송담당자 | {<br/>"managersType":"Hub" <br/>} | {<br/>"is_working": "0",  <br/>"user_id": "배송담당자 ID", <br/>"sequence":"",<br/>"is_working": },<br/>"hub_id":""}
+배송담당자 조회 | GET | /api/users/delivery-managers | 허브관리자,<br/>업체관리자,<br/>배송담당자 | jwt | {  <br/>"hubId": "d0913844-3fe3-4527-bde1-c4d588b946f4",  <br/>"sequence": null,  <br/>"isWorking": false,  <br/>"managerType": "Company"<br/>}
 배송담당자 수정 | PATCH | /api/users/delivery-managers | 허브관리자,<br/>업체관리자,<br/>배송담당자 | {<br/>"managersType":"Hub" <br/>} | 수정된내용
-배송담당자 전체조회 | GET | /api/users/page=1<br/>&size=8<br/>&sortBy=createAt<br/>&isAsc=true | 허브관리자,<br/>업체관리자,<br/>배송담당자 | { <br/>"hub_id"=,"managers_<br/>type"=,"sequence":"",<br/>"is_working": <br/>} | json { <br/>"hub_id"=,<br/>"managers_type"=,<br/>"sequence":"",<br/>"is_working": <br/>}
+배송담당자 전체조회 | GET | /api/users/page=1<br/>&size=8<br/>&sortBy=createAt<br/>&isAsc=true | 허브관리자,<br/>업체관리자,<br/>배송담당자 | { <br/>"hub_id"=,"managers_<br/>type"=,"sequence":"",<br/>"is_working": <br/>} | { <br/>"hub_id"=,<br/>"managers_type"=,<br/>"sequence":"",<br/>"is_working": <br/>}
 배송담당자 삭제 | DELETE | /api/users/delivery-managers | 허브관리자,<br/>업체담당자 | {<br/>"hub_id":" ", <br/>"user_id":" ", <br/>} | 삭제 내용
 
 <h1>슬랙 API</h1>
@@ -30,7 +30,7 @@
 슬랙 등록 | POST | /api/slacks | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체담당자 | {  <br/>"order-id": "12345678-9e53-48c4-bbc7-2425ec691888",  <br/>"depart-hub-name":"수원 허브",  <br/>"transit-point":"천안 허브",  <br/>"arrive-hub-name":"대전 허브",  <br/>"delivery-address":"대전광역시 중구",  <br/>"recipient-name": "문고은",  <br/>"recipient-slack-id":"01012345678",  <br/>"company-delivery-manager":"김민경",  <br/>"product-name": "랍스터 3kg",  <br/>"product-quantity": 3,  <br/>"request-notes": "긴급! 빠른배송 부탁드립니다."<br/>} | 작성된 슬랙메시지 번호
 슬랙 조회 | GET | /api/slacks/page={page}<br/>&size={size}<br/>&sort={sort}<br/>&orderby={orderby} | 마스터관리자 | {<br/>"page": "0", <br/>"size": "10", <br/>"sort": "CREATED", <br/>"orderby": "DESC" <br/>} | 슬랙(단건) 조회
 슬랙 검색 | GET | /api/slacks/search?<br/>query={query}<br/>&page={page}<br/>&size={size}<br/>&sort={sort}<br/>&orderby={orderby} | 마스터관리자 | {<br/>"page": "0",<br/> "size": "10", <br/>"sort": "CREATED", <br/>"orderby": "DESC" <br/>"transit-point": "천안 허브",<br/>"company-delivery-manager": "김민경"<br/>} | 슬랙메시지 검색 리스트
-슬랙 상태 변경 | PUT | /api/slacks/status | 마스터관리자 | {  <br/> "order-id": "12345678-9e53-48c4-bbc7-2425ec691710",  <br/>"send-status": "SEND_FAILURE<br/>} | 수정된 슬랙메시지 정보
+슬랙 상태 변경 | PUT | /api/slacks/status | 마스터관리자 | { <br/> "order-id": "12345678-9e53-48c4-bbc7-2425ec691710",  <br/>"send-status": "SEND_FAILURE<br/>} | 수정된 슬랙메시지 정보
 슬랙 삭제 | DELETE | /api/slacks/{id} | 마스터관리자 |   | 삭제된 슬랙메시지 번호
 
 
@@ -58,9 +58,9 @@
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
-주문 등록 | POST | /api/orders | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {  <br/>"receiver-company-id": "수령 업체 ID",  <br/>"product-id": "상품 ID",  <br/>"quantity": 개수,  <br/>"request-notes": "요청 사항",  <br/>"recipient-name": "수령인 이름",  <br/>"recipient-slack-id": "수령인 슬랙 ID"<br/>} | {<br/>"orderId": "생성된 주문 ID"<br/>}
+주문 등록 | POST | /api/orders | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | { <br/>"receiver-company-id": "수령 업체 ID",  <br/>"product-id": "상품 ID",  <br/>"quantity": 개수,  <br/>"request-notes": "요청 사항",  <br/>"recipient-name": "수령인 이름",  <br/>"recipient-slack-id": "수령인 슬랙 ID"<br/>} | {<br/>"orderId": "생성된 주문 ID"<br/>}
 주문 단 건 조회 | GET | /api/orders/{id} | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | id": “주문ID” | {<br/>"order-id": "주문 ID",  <br/>"requester-company-id": "공급 업체 ID",  <br/>"receiver-company-id": "수령 업체 ID",  <br/>"product-id": "상품 ID",  <br/>"quantity": 개수,  <br/>"request-notes": "요청 사항"<br/>}
-주문 수정 | PATCH | /api/orders/{id} | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {  <br/>"quantity": 개수,  <br/>"request-notes": "요청사항"<br>} | {<br/>"order-id": "주문 ID",  <br/>"requester-company-id": "공급 업체 ID",  <br/>"receiver-company-id": "수령 업체 ID",  <br/>"product-id": "상품 ID",  <br/>"quantity": 개수,  <br/>"request-notes": "요청 사항"<br/>}
+주문 수정 | PATCH | /api/orders/{id} | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | { <br/>"quantity": 개수,  <br/>"request-notes": "요청사항"<br>} | {<br/>"order-id": "주문 ID",  <br/>"requester-company-id": "공급 업체 ID",  <br/>"receiver-company-id": "수령 업체 ID",  <br/>"product-id": "상품 ID",  <br/>"quantity": 개수,  <br/>"request-notes": "요청 사항"<br/>}
 주문 삭제 | DELETE | /api/orders/{id} | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | "id": “주문ID” |  
 주문 전체 조회(검색) | GET | /api/orders?<br/>page=1&size=10<br/>&sortBy=createdAt<br/>&isAsc=true | 마스터관리자, <br/>허브관리자, <br/>업체중앙담당자, <br/>배송팀장 | {  <br/>"requester-company-id": "공급 업체 ID",  <br/>"receiver-company-id": "수령 업체 ID",  <br/>"product-id": "상품 ID"<br/>} | {<br/>"content": [    <br/>{      <br/>"order-id": "주문 ID",      <br/>"requester-company-id": "공급 업체 ID",      <br/>"receiver-company-id": "수령 업체 ID",      <br/>"product-id": "상품 ID",      <br/>"quantity": 개수,      <br/>"request-notes": "요청 사항"    <br/>}  <br/>],<br/>  ...<br/>}
 주문 취소 | DELETE | /api/orders/{id}/cancel | 마스터관리자, 허브관리자 | "id": “주문ID” |  
@@ -124,8 +124,8 @@ AI 등록 | POST | /api/ais | 배송담당자 | { <br/>"order-id": "order-id",<b
 기능 | Method | URL | 접근권한 | Request | Response
 -- | -- | -- | -- | -- | --
 재고 등록 | POST | 상품등록과 합침 | 마스터관리자, 허브관리자, 업체담당자 |   |  
-재고 조회 | GET | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 | json { "product_id": 3 } | 재고 단 건 내용
-재고 수정 | PUT | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자 | json { "quantity": 50 } | 수정된 재고 내용
+재고 조회 | GET | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 | { "product_id": 3 } | 재고 단 건 내용
+재고 수정 | PUT | /api/stocks/{stokId} | 마스터관리자, 허브관리자, 업체담당자 | { "quantity": 50 } | 수정된 재고 내용
 재고 삭제 | DELETE | /api/stocks/{stokId} | 마스터관리자, 허브관리자 |   |  
 재고 전체 조회 | GET | /api/stocks | 마스터관리자, 허브관리자, 업체담당자, 배송담당자 |   | 재고 전체 내용
 
