@@ -371,6 +371,9 @@ Spring Boot Entity 생성 시
 허브
 ![Image](https://github.com/user-attachments/assets/a7d6f6e3-3b6b-469f-aa0e-b8c66affb755)
 
+업체 및 상품
+<img width="853" alt="image (4)" src="https://github.com/user-attachments/assets/0109170a-1ab5-42f5-aeb6-7a2c37e0db0f" />
+
 주문-배송
 ![Image](https://github.com/user-attachments/assets/86c8de23-125e-468a-86c5-c07d48fa8055)
 
