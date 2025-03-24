@@ -364,6 +364,10 @@ Spring Boot Entity 생성 시
   <summary>도메인별 전략</summary>
 <br>
 <br>
+
+사용자 및 배송담담자
+![image](https://github.com/user-attachments/assets/8e264868-d06d-479b-9d59-d3fb7a49a7ab)
+
 인증인가
 
 ![Image](https://github.com/user-attachments/assets/636d514a-93c1-43ee-9744-f2f17bdaf200)
@@ -379,9 +383,6 @@ Spring Boot Entity 생성 시
 
 AI, Slack
 ![ai, slack architecture](https://github.com/user-attachments/assets/f2fd432c-b818-4336-b098-dfe237131b6f)
-
-사용자 및 배송담담자
-![image](https://github.com/user-attachments/assets/8e264868-d06d-479b-9d59-d3fb7a49a7ab)
 
 </details>
 <details>
