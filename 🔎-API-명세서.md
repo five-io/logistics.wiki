@@ -50,7 +50,7 @@
 허브 전체 조회 | GET | /api/hubs/search | 마스터관리자,허브관리자, 업체담당자, 배송담당자 | {“searchText”:“화성”,“sort”:“createdAt,updatedAt”,“page”:1,“size”:10} | 허브 리스트
 허브 삭제 | DELETE | /api/hubs/{id} | 마스터관리자 | {"hub_id": 1} | 허브 삭제 결과
 
-<h1>이동정보관리 API</h1>
+<h1>이동 정보 API</h1>
 
 기능 | Method | URL | 접근권한 | request | response
 -- | -- | -- | -- | -- | --
