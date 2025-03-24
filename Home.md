@@ -34,7 +34,7 @@
 -- | -- | -- | --
 user_id | BIGINT | 사용자 ID | NotNull, PK
 slack_id | VARCHAR(255) | 슬랙 ID | NotNull
-role | ENUM | 사용자 역할(master,  delivery_manager, company_manager, customer) | NotNull
+role | ENUM | 사용자 역할<br/>(master,<br/> delivery_manager,<br/> company_manager,<br/> customer) | NotNull
 username | VARCHAR(100) | 유저 이름 | NotNull
 password | VARCHAR(100) | 사용자 비밀번호 | NotNull
 hub_id | UUID | 허브 ID | NotNull
@@ -44,7 +44,7 @@ hub_id | UUID | 허브 ID | NotNull
 필드 이름 | 데이터 타입 | 설명 | 제약사항
 -- | -- | -- | --
 user_id | BIGINT | 사용자 ID | FK
-managers_type | ENUM | 배송담당자 타입 (허브, 업체) | NotNull
+managers_type | ENUM | 배송담당자 타입<br/> (허브, 업체) | NotNull
 sequence | VARCHAR(100) | 배송순번 | 
 is_working | BOOLEAN | 현재상태 | NotNull
 
@@ -75,7 +75,7 @@ send_status | ENUM | 발신 상태 | NotNull
 company_id | UUID | 업체 ID | NotNull, PK
 hub_id | UUID | 허브 ID | NotNull
 company_name | VARCHAR(255) | 업체 이름 | NotNull
-company_type | ENUM | 업체 종류 (생산, 수령) | NotNull
+company_type | ENUM | 업체 종류<br/> (생산, 수령) | NotNull
 company_address | VARCHAR(255) | 업체 주소 | NotNull
 
 <h3>5. 상품 (p_products)</h3>
@@ -105,7 +105,7 @@ quantity | BIGINT | 수량 | NotNull
 delivery_routes_id | UUID | 배송경로 ID | NotNull, PK
 delivery_id | UUID | 배송 ID | NotNull, FK
 delivery_manager_id | BIGINT | 배송담당자 ID | NotNull, Unique
-sequence | INT | 시퀀스 (배송 경로 상 허브의 순번) |
+sequence | INT | 시퀀스<br/> (배송 경로 상 허브의 순번) |
 depart_hub_id | UUID | 출발허브 ID |
 arrive_hub_id | UUID | 도착허브 ID |
 estimated_distance_km | DOUBLE | 예상 거리 |
