@@ -407,8 +407,8 @@ AI, Slack
 <details>
   <summary>우선순위</summary>
 <br>
-<br>
 🔴 최우선 순위    🟡우선 순위     🟢하위 순위
+<br>
 
 양수영
 
