@@ -2,7 +2,7 @@
 
 
 | 기능 | Method | URL | 접근권한 | Request | Response  |
--- | -- | -- | -- | -- | --
+|--|--|--|--|--|---|
 | 회원가입       | POST   | /api/users/signUp        | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{` <br/>`"username":"test0311",` <br/>`"password":"Test0311@", `<br/>`"name":"tester", `<br/>`"slackId":"123445", `<br/>`"role":"ROLE_MASTER", `<br/>`"hubId":"3fa85f64-5717-4562-b3fc-2c963f66afa6"`<br/>`}` | `"회원가입 완료"` |
 | 로그인        | POST   | /api/users/signIn           | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | `{`<br/>` "username":"test4", `<br/>`"password":"Abcd1234@" `<br/>`}` | `jwt`     |
 | 로그아웃      | POST   | /api/users/logout          | 마스터관리자, <br/>허브관리자, <br/>배송담당자, <br/>업체관리자     | 없음                                                                                                                                                                                                                   | `"로그아웃 완료"` |
